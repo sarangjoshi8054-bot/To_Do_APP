@@ -1,0 +1,76 @@
+.todoitems {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0px;
+  align-items: center;
+}
+
+.todoitems-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.todoitems-text {
+  padding-left: 16px;
+  color: #404040;
+  font-size: 22px;
+}
+
+.todoitems-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.todoitems-cross-icon {
+  cursor: pointer;
+  padding-right: 25px;
+}
+
+.todoitems-edit-icon {
+  cursor: pointer;
+  font-size: 20px;
+  padding-right: 5px;
+}
+
+.line-through {
+  text-decoration: line-through solid black 3px;
+}
+
+.todoitems-edit-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.todoitems-edit-input {
+  border-radius: 50px;
+  background: #edeef0;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  width: 300px;
+}
+
+.todoitems-save-btn {
+  background: #002765;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.todoitems-cancel-btn {
+  background: #aaaaaa;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
